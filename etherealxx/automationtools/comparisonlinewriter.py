@@ -1,3 +1,4 @@
+import utils.session
 import os
 
 curdir = os.path.realpath(__file__)
